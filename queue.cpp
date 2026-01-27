@@ -54,8 +54,7 @@ int main(){
 	Queue obj;
 	int choice,x;
 	cout<<"Menu Program: queue as ADT\n";
-	cout<<"Press 1 for make queue empty.\nPress 2 for enqueue element.\nPress 3 for dequeue element.\nPress 4 for traverse(display the elements).\nPress 5 for exiting the program!\n";
-	
+	cout<<"Press 1 for make queue empty.\nPress 2 for enqueue element.\nPress 3 for dequeue element.\nPress 4 for display the elements.\nPress 5 for displaying name.\n";
 	do{
 		cout<<"Enter ur choice: ";
 	cin>>choice;
@@ -78,7 +77,7 @@ int main(){
 		obj.display();
 		break;
 	case 5:
-			cout<<"Exiting......\n";
+			cout<<"Swornima Dangol\n";
 			break;
 	default:
 				cout<<"ERROR!\n";
